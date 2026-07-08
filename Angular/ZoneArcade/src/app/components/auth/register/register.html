@@ -1,0 +1,17 @@
+<div class="login-container">
+  <div class="login-card">
+    <h2 style="color: white; margin-bottom: 20px;">REGISTATION</h2>
+    
+    <form (ngSubmit)="onRegister()">
+      <input [(ngModel)]="user.Username" name="Username" placeholder="Username" required>
+      <input type="password" [(ngModel)]="user.Password" name="Password" placeholder="Password" required>
+      <input [(ngModel)]="user.Email" name="Email" placeholder="Email" required>
+      <input [(ngModel)]="user.FirstName" name="FirstName" placeholder="First Name">
+      <input [(ngModel)]="user.LastName" name="LastName" placeholder="Last Name">
+      <input [(ngModel)]="user.Phone" name="Phone" placeholder="Phone">
+      <input [(ngModel)]="user.Address" name="Address" placeholder="Address">
+      
+      <button type="submit">TO REGISTER</button>
+    </form>
+  </div>
+</div>

@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="ZoneArcade.API/ZoneArcade.API.csproj" Id="3e02c50b-60bf-4c93-a018-30f337648176" />
+  <Project Path="ZoneArcade.BLL/ZoneArcade.BLL.csproj" Id="081ebe2b-b55b-4bab-b41b-9bb0922f66c8" />
+  <Project Path="ZoneArcade.DAL/ZoneArcade.DAL.csproj" Id="5d58559f-5ee2-4311-ac4f-8df65b772cc6" />
+  <Project Path="ZoneArcade.DTO/ZoneArcade.DTO.csproj" Id="34716bd0-6789-4f98-a769-4eb718ecdb0c" />
+  <Project Path="ZoneArcade.WebApi/ZoneArcade.WebApi.csproj" />
+</Solution>

@@ -1,0 +1,8 @@
+<div class="product-card">
+  <h3>{{ product.productName }}</h3>
+  <p>{{ product.description }}</p>
+  <p>Precio: {{ product.price | currency }}</p>
+  
+<button (click)="onMoreDetails()">More Details</button>
+<button (click)="onAddToCart(product)" class="buy-btn">add to cart</button>
+</div>

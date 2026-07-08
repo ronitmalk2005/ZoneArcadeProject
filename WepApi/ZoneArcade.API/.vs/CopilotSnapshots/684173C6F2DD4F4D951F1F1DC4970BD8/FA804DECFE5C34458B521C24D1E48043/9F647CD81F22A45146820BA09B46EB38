@@ -1,0 +1,100 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using ZoneArcade.DAL;
+using ZoneArcade.DAL.Models;
+using ZoneArcade.DTO;
+
+namespace ZoneArcade.BLL
+{
+    public class UsersBLL : IUsersBLL
+    {
+        private readonly IUsersDAL _usersDAL;
+
+        public UsersBLL(IUsersDAL usersDAL)
+        {
+            _usersDAL = usersDAL;
+        }
+
+        public IEnumerable<UserDTO> GetUsers()
+        {
+            var users = _usersDAL.GetUsers();
+
+            return users.Select(u => new UserDTO
+            {
+                UserId = u.UserId,
+                Username = u.Username,
+                Email = u.Email
+            });
+        }
+
+        public UserDTO GetUserById(int id)
+        {
+            var user = _usersDAL.GetUserById(id);
+            if (user == null) return null;
+
+            return new UserDTO
+            {
+                UserId = user.UserId,
+                Username = user.Username,
+                Email = user.Email
+            };
+        }
+
+        public void AddUser(UserDTO userDto)
+        {
+            if (string.IsNullOrWhiteSpace(userDto?.Email))
+                throw new System.ArgumentException("Email is required");
+
+            // Check for existing email to provide a friendly error and reduce DB errors
+            var existing = _usersDAL.GetUserByEmail(userDto.Email);
+            if (existing != null)
+                throw new System.InvalidOperationException("Email already in use");
+
+            var userEntity = new Users
+            {
+                Username = userDto.Username,
+                Email = userDto.Email,
+                Password = userDto.Password, // ¡Ahora pasamos la contraseña!
+                FirstName = userDto.FirstName,
+                LastName = userDto.LastName,
+                Phone = userDto.Phone,
+                Address = userDto.Address
+            };
+
+            _usersDAL.AddUser(userEntity);
+        }
+        public void UpdateUser(UserDTO userDto)
+        {
+            var existingUser = _usersDAL.GetUserById(userDto.UserId);
+
+            if (existingUser != null)
+            {
+                existingUser.Username = userDto.Username;
+                existingUser.Email = userDto.Email;
+
+                _usersDAL.UpdateUser(existingUser);
+            }
+        }
+        public UserDTO GetUserByCredentials(string username, string password)
+        {
+            var user = _usersDAL.GetUserByCredentials(username, password);
+
+            if (user == null)
+                return null;
+
+            return new UserDTO
+            {
+                UserId = user.UserId,
+                Username = user.Username,
+                Email = user.Email
+            };
+        }
+        public void DeleteUser(int id)
+        {
+            _usersDAL.DeleteUser(id);
+        }
+    }
+}

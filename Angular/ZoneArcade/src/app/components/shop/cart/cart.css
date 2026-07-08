@@ -1,0 +1,61 @@
+/* Contenedor padre, fondo oscuro */
+.main-container {
+  background-color: #0a0a0c;
+  min-height: 100vh;
+  padding: 20px;
+  color: #ffffff; /* Texto blanco por defecto */
+}
+
+/* El item del carrito */
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #121216;
+  border: 1px solid rgba(0, 242, 255, 0.3);
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  color: #ffffff; /* Asegura que el texto sea blanco */
+}
+
+/* Aseguramos que h3 y p sean blancos dentro del item */
+.cart-item h3, .cart-item p {
+  color: #ffffff;
+  margin: 5px 0;
+}
+
+/* Controles de cantidad */
+.quantity-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #ffffff;
+}
+
+.quantity-controls button {
+  background: #00f2ff;
+  border: none;
+  padding: 5px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Botón de eliminar */
+.cart-item button:last-child {
+  background: #ff4757;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Total */
+.cart-total {
+  color: #00f2ff;
+  text-align: right;
+  margin-top: 30px;
+  font-size: 1.5rem;
+}

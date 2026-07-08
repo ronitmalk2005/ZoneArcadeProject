@@ -1,0 +1,9 @@
+### Obtener todas las categorías
+GET {{ZoneArcade.WebApi_HostAddress}}/api/Category
+Accept: application/json
+
+###
+
+### Obtener una categoría por ID (Prueba con el ID 1 o alguno existente)
+GET {{ZoneArcade.WebApi_HostAddress}}/api/Category/1
+Accept: application/json

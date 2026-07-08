@@ -1,0 +1,40 @@
+.navbar-gamer {
+  background: rgba(16, 16, 22, 0.95) !important; /* Oscuro con transparencia */
+  color: #fff;
+  border-bottom: 2px solid #00f2ff; /* El borde neón de tu Hero */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+  padding: 0 20px;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.5rem;
+  color: #00f2ff;
+  letter-spacing: 1px;
+}
+
+.spacer {
+  flex: 1 1 auto;
+}
+
+.nav-links button {
+  color: #ccc;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links button:hover {
+  color: #00f2ff;
+  background: rgba(0, 242, 255, 0.1);
+}
+
+.logout-btn {
+  color: #ff4757 !important; /* Rojo para resaltar la salida */
+  border: 1px solid #ff4757;
+  margin-left: 10px;
+}
+
+.logout-btn:hover {
+  background: #ff4757 !important;
+  color: white !important;
+}

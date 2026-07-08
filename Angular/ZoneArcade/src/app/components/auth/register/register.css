@@ -1,0 +1,63 @@
+/* Centrar el login en toda la pantalla */
+.login-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  background: #0a0a0c;
+
+  /* Esto hace que ocupe toda la pantalla menos el tamaño del navbar */
+  min-height: calc(100vh - 64px); 
+
+
+}
+
+/* El formulario en sí */
+.login-card {
+  background: rgba(22, 22, 26, 0.7);
+  backdrop-filter: blur(10px);
+  border: 2px solid rgba(0, 242, 255, 0.2);
+  padding: 25px 40px; /* Reducimos el padding vertical de 50 a 25 */
+  border-radius: 25px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.8);
+  margin: 20px 0; /* Añadimos margen arriba y abajo para que no toque los bordes */
+}
+
+/* Estilo de los inputs */
+input {
+  width: 100%;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 10px;
+background: rgba(0, 0, 0, 0.3);
+  border: 1px solid #333;
+  color: white;
+  transition: all 0.3s ease;
+  box-sizing: border-box; /* Importante para que el padding no rompa el ancho */
+}
+
+input:focus {
+  outline: none;
+  border-color: #00f2ff;
+box-shadow: 0 0 10px #00f2ff;}
+
+/* Botón estilo Gamer */
+button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 10px;
+  background: #00f2ff;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #00d4df;
+  box-shadow: 0 0 15px #00f2ff;
+}

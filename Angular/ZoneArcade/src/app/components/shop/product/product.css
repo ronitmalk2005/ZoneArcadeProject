@@ -1,0 +1,43 @@
+.product-card {
+  background: rgba(22, 22, 26, 0.8);
+  border: 1px solid rgba(0, 242, 255, 0.2);
+  border-radius: 15px;
+  padding: 20px;
+  backdrop-filter: blur(5px);
+  text-align: center;
+  transition: all 0.3s ease;
+  
+  /* ESTAS SON LAS LÍNEAS QUE ARREGLAN TU PROBLEMA */
+  color: #ffffff; /* Asegura que todo el texto sea blanco */
+}
+
+/* Para que el nombre del producto destaque */
+.product-card h3 {
+  color: #00f2ff; /* Color neón para el título */
+  margin-bottom: 10px;
+}
+
+/* Para que la descripción no sea tan opaca */
+.product-card p {
+  color: #cccccc; /* Un gris claro que se lee perfecto sobre el fondo oscuro */
+  font-size: 0.95rem;
+}
+.product-card:hover {
+  transform: translateY(-10px);
+  border-color: #00f2ff;
+  box-shadow: 0 10px 20px rgba(0, 242, 255, 0.2);
+}
+
+button {
+  background: transparent;
+  border: 1px solid #00f2ff;
+  color: #00f2ff;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #00f2ff;
+  color: #0a0a0c;
+}
