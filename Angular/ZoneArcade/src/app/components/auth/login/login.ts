@@ -29,6 +29,7 @@ onLogin() {
 
       if(isPlatformBrowser(this.platformId)){
   localStorage.setItem('username', response.username);
+
    window.location.reload();
 }
 

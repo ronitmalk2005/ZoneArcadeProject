@@ -7,19 +7,16 @@
   text-align: center;
   transition: all 0.3s ease;
   
-  /* ESTAS SON LAS LÍNEAS QUE ARREGLAN TU PROBLEMA */
-  color: #ffffff; /* Asegura que todo el texto sea blanco */
+  color: #ffffff; 
 }
 
-/* Para que el nombre del producto destaque */
 .product-card h3 {
-  color: #00f2ff; /* Color neón para el título */
+  color: #00f2ff; 
   margin-bottom: 10px;
 }
 
-/* Para que la descripción no sea tan opaca */
 .product-card p {
-  color: #cccccc; /* Un gris claro que se lee perfecto sobre el fondo oscuro */
+  color: #cccccc; 
   font-size: 0.95rem;
 }
 .product-card:hover {

@@ -5,46 +5,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{154C22DB-C595-65B2-C607-F87F08C73309}|ZoneArcade.WebApi\\ZoneArcade.WebApi.csproj|c:\\users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\documents\\zonearcadestore\\wepapi\\zonearcade.api\\zonearcade.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{154C22DB-C595-65B2-C607-F87F08C73309}|ZoneArcade.WebApi\\ZoneArcade.WebApi.csproj|solutionrelative:zonearcade.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{154C22DB-C595-65B2-C607-F87F08C73309}|ZoneArcade.WebApi\\ZoneArcade.WebApi.csproj|c:\\users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\documents\\zonearcadestore\\wepapi\\zonearcade.api\\zonearcade.webapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{154C22DB-C595-65B2-C607-F87F08C73309}|ZoneArcade.WebApi\\ZoneArcade.WebApi.csproj|solutionrelative:zonearcade.webapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{154C22DB-C595-65B2-C607-F87F08C73309}|ZoneArcade.WebApi\\ZoneArcade.WebApi.csproj|c:\\users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\documents\\zonearcadestore\\wepapi\\zonearcade.api\\zonearcade.webapi\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{154C22DB-C595-65B2-C607-F87F08C73309}|ZoneArcade.WebApi\\ZoneArcade.WebApi.csproj|solutionrelative:zonearcade.webapi\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{154C22DB-C595-65B2-C607-F87F08C73309}|ZoneArcade.WebApi\\ZoneArcade.WebApi.csproj|c:\\users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\documents\\zonearcadestore\\wepapi\\zonearcade.api\\zonearcade.webapi\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{154C22DB-C595-65B2-C607-F87F08C73309}|ZoneArcade.WebApi\\ZoneArcade.WebApi.csproj|solutionrelative:zonearcade.webapi\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{154C22DB-C595-65B2-C607-F87F08C73309}|ZoneArcade.WebApi\\ZoneArcade.WebApi.csproj|c:\\users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\documents\\zonearcadestore\\wepapi\\zonearcade.api\\zonearcade.webapi\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{154C22DB-C595-65B2-C607-F87F08C73309}|ZoneArcade.WebApi\\ZoneArcade.WebApi.csproj|solutionrelative:zonearcade.webapi\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{34716BD0-6789-4F98-A769-4EB718ECDB0C}|ZoneArcade.DTO\\ZoneArcade.DTO.csproj|C:\\Users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\Documents\\ZoneArcadeStore\\WepApi\\ZoneArcade.API\\zonearcade.dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{34716BD0-6789-4F98-A769-4EB718ECDB0C}|ZoneArcade.DTO\\ZoneArcade.DTO.csproj|solutionrelative:zonearcade.dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5D58559F-5EE2-4311-AC4F-8DF65B772CC6}|ZoneArcade.DAL\\ZoneArcade.DAL.csproj|C:\\Users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\Documents\\ZoneArcadeStore\\WepApi\\ZoneArcade.API\\zonearcade.dal\\usersdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5D58559F-5EE2-4311-AC4F-8DF65B772CC6}|ZoneArcade.DAL\\ZoneArcade.DAL.csproj|solutionrelative:zonearcade.dal\\usersdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5D58559F-5EE2-4311-AC4F-8DF65B772CC6}|ZoneArcade.DAL\\ZoneArcade.DAL.csproj|C:\\Users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\Documents\\ZoneArcadeStore\\WepApi\\ZoneArcade.API\\zonearcade.dal\\iusersdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5D58559F-5EE2-4311-AC4F-8DF65B772CC6}|ZoneArcade.DAL\\ZoneArcade.DAL.csproj|solutionrelative:zonearcade.dal\\iusersdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{081EBE2B-B55B-4BAB-B41B-9BB0922F66C8}|ZoneArcade.BLL\\ZoneArcade.BLL.csproj|C:\\Users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\Documents\\ZoneArcadeStore\\WepApi\\ZoneArcade.API\\zonearcade.bll\\usersbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{081EBE2B-B55B-4BAB-B41B-9BB0922F66C8}|ZoneArcade.BLL\\ZoneArcade.BLL.csproj|solutionrelative:zonearcade.bll\\usersbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{081EBE2B-B55B-4BAB-B41B-9BB0922F66C8}|ZoneArcade.BLL\\ZoneArcade.BLL.csproj|C:\\Users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\Documents\\ZoneArcadeStore\\WepApi\\ZoneArcade.API\\zonearcade.bll\\productbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{081EBE2B-B55B-4BAB-B41B-9BB0922F66C8}|ZoneArcade.BLL\\ZoneArcade.BLL.csproj|solutionrelative:zonearcade.bll\\productbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{081EBE2B-B55B-4BAB-B41B-9BB0922F66C8}|ZoneArcade.BLL\\ZoneArcade.BLL.csproj|C:\\Users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\Documents\\ZoneArcadeStore\\WepApi\\ZoneArcade.API\\zonearcade.bll\\iusersbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{081EBE2B-B55B-4BAB-B41B-9BB0922F66C8}|ZoneArcade.BLL\\ZoneArcade.BLL.csproj|solutionrelative:zonearcade.bll\\iusersbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -54,128 +14,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 10,
+          "SelectedChildIndex": 0,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "ProductController.cs",
-              "DocumentMoniker": "C:\\Users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\Documents\\ZoneArcadeStore\\WepApi\\ZoneArcade.API\\ZoneArcade.WebApi\\Controllers\\ProductController.cs",
-              "RelativeDocumentMoniker": "ZoneArcade.WebApi\\Controllers\\ProductController.cs",
-              "ToolTip": "C:\\Users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\Documents\\ZoneArcadeStore\\WepApi\\ZoneArcade.API\\ZoneArcade.WebApi\\Controllers\\ProductController.cs",
-              "RelativeToolTip": "ZoneArcade.WebApi\\Controllers\\ProductController.cs",
-              "ViewState": "AgIAACsAAAAAAAAAAAAkwDgAAABQAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T16:27:39.453Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "CategoryController.cs",
-              "DocumentMoniker": "C:\\Users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\Documents\\ZoneArcadeStore\\WepApi\\ZoneArcade.API\\ZoneArcade.WebApi\\Controllers\\CategoryController.cs",
-              "RelativeDocumentMoniker": "ZoneArcade.WebApi\\Controllers\\CategoryController.cs",
-              "ToolTip": "C:\\Users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\Documents\\ZoneArcadeStore\\WepApi\\ZoneArcade.API\\ZoneArcade.WebApi\\Controllers\\CategoryController.cs",
-              "RelativeToolTip": "ZoneArcade.WebApi\\Controllers\\CategoryController.cs",
-              "ViewState": "AgIAAFQAAAAAAAAAAAAowGIAAACZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T16:26:03.146Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "ProductBLL.cs",
-              "DocumentMoniker": "C:\\Users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\Documents\\ZoneArcadeStore\\WepApi\\ZoneArcade.API\\ZoneArcade.BLL\\ProductBLL.cs",
-              "RelativeDocumentMoniker": "ZoneArcade.BLL\\ProductBLL.cs",
-              "ToolTip": "C:\\Users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\Documents\\ZoneArcadeStore\\WepApi\\ZoneArcade.API\\ZoneArcade.BLL\\ProductBLL.cs",
-              "RelativeToolTip": "ZoneArcade.BLL\\ProductBLL.cs",
-              "ViewState": "AgIAAF4AAAAAAAAAAAAwwCcAAABMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T16:24:15.456Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "IUsersBLL.cs",
-              "DocumentMoniker": "C:\\Users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\Documents\\ZoneArcadeStore\\WepApi\\ZoneArcade.API\\ZoneArcade.BLL\\IUsersBLL.cs",
-              "RelativeDocumentMoniker": "ZoneArcade.BLL\\IUsersBLL.cs",
-              "ToolTip": "C:\\Users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\Documents\\ZoneArcadeStore\\WepApi\\ZoneArcade.API\\ZoneArcade.BLL\\IUsersBLL.cs",
-              "RelativeToolTip": "ZoneArcade.BLL\\IUsersBLL.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-28T18:37:51.875Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "IUsersDAL.cs",
-              "DocumentMoniker": "C:\\Users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\Documents\\ZoneArcadeStore\\WepApi\\ZoneArcade.API\\ZoneArcade.DAL\\IUsersDAL.cs",
-              "RelativeDocumentMoniker": "ZoneArcade.DAL\\IUsersDAL.cs",
-              "ToolTip": "C:\\Users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\Documents\\ZoneArcadeStore\\WepApi\\ZoneArcade.API\\ZoneArcade.DAL\\IUsersDAL.cs",
-              "RelativeToolTip": "ZoneArcade.DAL\\IUsersDAL.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAIwBEAAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-27T15:04:39.083Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "OrderController.cs",
-              "DocumentMoniker": "C:\\Users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\Documents\\ZoneArcadeStore\\WepApi\\ZoneArcade.API\\ZoneArcade.WebApi\\Controllers\\OrderController.cs",
-              "RelativeDocumentMoniker": "ZoneArcade.WebApi\\Controllers\\OrderController.cs",
-              "ToolTip": "C:\\Users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\Documents\\ZoneArcadeStore\\WepApi\\ZoneArcade.API\\ZoneArcade.WebApi\\Controllers\\OrderController.cs",
-              "RelativeToolTip": "ZoneArcade.WebApi\\Controllers\\OrderController.cs",
-              "ViewState": "AgIAABsAAAAAAAAAAAAYwC4AAABFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-27T14:51:41.616Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "UsersDAL.cs",
-              "DocumentMoniker": "C:\\Users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\Documents\\ZoneArcadeStore\\WepApi\\ZoneArcade.API\\ZoneArcade.DAL\\UsersDAL.cs",
-              "RelativeDocumentMoniker": "ZoneArcade.DAL\\UsersDAL.cs",
-              "ToolTip": "C:\\Users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\Documents\\ZoneArcadeStore\\WepApi\\ZoneArcade.API\\ZoneArcade.DAL\\UsersDAL.cs",
-              "RelativeToolTip": "ZoneArcade.DAL\\UsersDAL.cs",
-              "ViewState": "AgIAADIAAAAAAAAAAAA9wCAAAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-27T09:15:05.767Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "UsersBLL.cs",
-              "DocumentMoniker": "C:\\Users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\Documents\\ZoneArcadeStore\\WepApi\\ZoneArcade.API\\ZoneArcade.BLL\\UsersBLL.cs",
-              "RelativeDocumentMoniker": "ZoneArcade.BLL\\UsersBLL.cs",
-              "ToolTip": "C:\\Users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\Documents\\ZoneArcadeStore\\WepApi\\ZoneArcade.API\\ZoneArcade.BLL\\UsersBLL.cs",
-              "RelativeToolTip": "ZoneArcade.BLL\\UsersBLL.cs",
-              "ViewState": "AgIAAFEAAAAAAAAAAAAowD0AAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-27T06:36:41.332Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "UserDTO.cs",
-              "DocumentMoniker": "C:\\Users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\Documents\\ZoneArcadeStore\\WepApi\\ZoneArcade.API\\ZoneArcade.DTO\\UserDTO.cs",
-              "RelativeDocumentMoniker": "ZoneArcade.DTO\\UserDTO.cs",
-              "ToolTip": "C:\\Users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\Documents\\ZoneArcadeStore\\WepApi\\ZoneArcade.API\\ZoneArcade.DTO\\UserDTO.cs",
-              "RelativeToolTip": "ZoneArcade.DTO\\UserDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-27T06:27:49.817Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "UsersController.cs",
-              "DocumentMoniker": "C:\\Users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\Documents\\ZoneArcadeStore\\WepApi\\ZoneArcade.API\\ZoneArcade.WebApi\\Controllers\\UsersController.cs",
-              "RelativeDocumentMoniker": "ZoneArcade.WebApi\\Controllers\\UsersController.cs",
-              "ToolTip": "C:\\Users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\Documents\\ZoneArcadeStore\\WepApi\\ZoneArcade.API\\ZoneArcade.WebApi\\Controllers\\UsersController.cs",
-              "RelativeToolTip": "ZoneArcade.WebApi\\Controllers\\UsersController.cs",
-              "ViewState": "AgIAABwAAAAAAAAAAAA5wDUAAAA6AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-27T06:22:05.192Z"
-            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -184,7 +24,7 @@
               "RelativeDocumentMoniker": "ZoneArcade.WebApi\\Program.cs",
               "ToolTip": "C:\\Users\\\u05DE\u05E9\u05EA\u05DE\u05E9\\Documents\\ZoneArcadeStore\\WepApi\\ZoneArcade.API\\ZoneArcade.WebApi\\Program.cs",
               "RelativeToolTip": "ZoneArcade.WebApi\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-25T14:26:29.714Z",
               "EditorCaption": ""

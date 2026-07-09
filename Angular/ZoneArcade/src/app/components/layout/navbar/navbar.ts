@@ -17,7 +17,7 @@ import {  Inject, PLATFORM_ID } from '@angular/core';
 export class Navbar {
 
   username:string = 'Guest';
-
+  isadmin:boolean = true;
   constructor(
     @Inject(PLATFORM_ID) private platformId: Object
   ){}
@@ -34,6 +34,10 @@ export class Navbar {
 
     }
   }
+  isAdmin(): boolean {
+  const user = localStorage.getItem('username'); 
+  return user === 'pro'; 
+}
   logout(){
     localStorage.clear();
     window.location.reload();

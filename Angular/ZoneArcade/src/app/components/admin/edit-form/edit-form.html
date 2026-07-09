@@ -1,0 +1,13 @@
+<div class="product-card">
+  <h2>Edit Product</h2>
+  
+  <form [formGroup]="editForm" (ngSubmit)="updateProduct()">
+    <input formControlName="productName" placeholder="Product Name">
+    <input formControlName="price" type="number" placeholder="Price">
+    <input formControlName="stockQuantity" type="number" placeholder="Stock">
+    <input formControlName="description" placeholder="Description">
+    <input formControlName="imageSrc" placeholder="Image URL">
+    
+    <button type="submit">SAVE CHANGES</button>
+  </form>
+</div>

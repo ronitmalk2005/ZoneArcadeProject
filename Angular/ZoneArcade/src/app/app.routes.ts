@@ -7,6 +7,8 @@ import { Cart } from './components/shop/cart/cart';
 import { AdminDashboard } from './components/admin/admin-dashboard/admin-dashboard';
 import { Error } from './components/layout/error/error';
 import { ProductList } from './components/shop/product-list/product-list';
+import { ProductForm } from './components/admin/product-form/product-form';
+import { EditForm } from './components/admin/edit-form/edit-form';
 
 export const routes: Routes = [
 
@@ -18,7 +20,10 @@ export const routes: Routes = [
 {path:'product/:id',component: ProductDetail},
 {path:'cart',component: Cart},
 {path:'admin',component: AdminDashboard},
+{ path: 'admin/new', component: ProductForm },
+{ path: 'admin/edit/:id', component: EditForm },
 {path:'**',component: Error},
+
 
 
 ];

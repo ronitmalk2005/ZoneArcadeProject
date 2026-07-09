@@ -1,1 +1,30 @@
-<p>admin-dashboard works!</p>
+<div class="body">
+<div class="admin-container">
+  <h1>Admin Dashboard</h1>
+  <button routerLink="/admin/new">Add New Product</button>
+
+  <!-- Esta clase .product-card es la que le da el look que buscas -->
+  <div class="product-card">
+    <table>
+      <thead>
+        <tr>
+          <th>Product Name</th>
+          <th>Price</th>
+          <th>Stock</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let p of products">
+          <td>{{ p.productName }}</td>
+          <td>{{ p.price | currency }}</td>
+          <td>{{ p.stockQuantity }}</td>
+          <td>
+            <button [routerLink]="['/admin/edit', p.productId]">Edit</button>
+            <button (click)="delete(p.productId)">Delete</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div></div>
